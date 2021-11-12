@@ -6,4 +6,4 @@ Dylan McCarthy
 Gage Goodwin  
 
 ## Important links and documentation
-This information is located in 
+This information is located in 'Project Resource Documentation'
